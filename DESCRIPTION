@@ -1,5 +1,5 @@
 Package: JASPAR2014
-Version: 1.49.0
+Version: 1.50.0
 Date: 2014-03-10
 Title: Data package for JASPAR
 Description: Data package for JASPAR 2014. To search this databases, please use the package TFBSTools.
